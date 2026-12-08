@@ -58,3 +58,7 @@ require (
 	golang.org/x/sys v0.49.0 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 )
+
+// Remediate GHSA-8r27-mm5g-38ww / GO-2026-6905 (negative archive-member size panic in unmaintained github.com/blakesmith/ar)
+// until github.com/goreleaser/nfpm/v2 drops or replaces the dependency.
+replace github.com/blakesmith/ar => github.com/sbomify/ar v0.0.0-20261110120314-cac91ea00b05
