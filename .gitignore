@@ -6,3 +6,6 @@ mc-release/
 mineos-release/
 aistor-release/
 minio.service
+.code-review-graph/
+graphify-out/
+*.log
