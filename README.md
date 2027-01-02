@@ -14,7 +14,7 @@ Maintained fork of [minio/pkger](https://github.com/minio/pkger). It applies sec
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Packaging toolchain generating reproducible Debian, RPM, and APK packages for sovereign storage binaries deployed on Dark Gravity nodes.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Packaging toolchain generating reproducible Debian, RPM, and APK packages for sovereign storage binaries deployed on Dark Gravity nodes.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
